@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Contact Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <div class="container">
+        <h3>Contact Us</h3>
+        <p class="text">You will hear from us at the earliest!</p>
+        <form action="#">
+            <div class="input-wrapper">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" name="name" class="field" placeholder="Full Name" required pattern="[a-zA-Z]{2,22}"
+                    title="Please Enter Min 2 And Max 22 Letters Only...">
+            </div>
+            <div class="input-wrapper">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" name="email" class="field" placeholder="Email" required>
+            </div>
+            <div class="input-wrapper">
+                <i class="fa-solid fa-phone"></i>
+                <input type="tel" name="phone" class="field" placeholder="Phone" required pattern="[0-9]+"
+                    title="Please Enter 10 Digits Only...">
+            </div>
+            <textarea name="message" class="msg" rows="5" placeholder="Any comment or your query" required></textarea>
+            <button type="submit" class="btn">Send</button>
+        </form>
+        <p>You can also contact us at 181-1711-322</p>
+    </div>
+
+</body>
+</html>

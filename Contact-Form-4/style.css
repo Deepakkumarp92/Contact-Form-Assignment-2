@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    background: linear-gradient(to right, #34e77e, #35e97e, #25c685, #1aac8a, #149f8c, #139e8c);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+    padding: 22px;
+}
+.container{
+    width: 850px;
+    display: flex;
+    flex-wrap: wrap;
+    overflow: hidden;
+    border-radius: 6px;
+}
+.contact-info{
+    height: 370px;
+    background-color: #38ef7d;
+}
+.contact-form{
+    background-color: #12192c;
+    padding: 32px 35px;
+}
+.contact-info,.contact-form{
+    width: 425px;
+    flex-grow: 1;
+}
+.contact-info,.contact-form,.icon{
+    position: relative;
+}
+.heading{
+    font-size: 3rem;
+    margin: 40px 0;
+}
+.fa-brands,.fa-solid{
+     font-size: 22px;
+     padding: 8px;
+     background-color: #e1ebfe;
+     color: gray;
+     border-radius: 8px;
+     margin: 0 5px;
+     transition: 0.4s;
+}
+.main{
+    background-color: #11998e;
+    border-radius: 50%;
+    position: absolute;
+}
+.circle-1{
+    height: 350px;
+    width: 350px;
+    top: -47%;
+    left: -26%;
+}
+.circle-2{
+    height: 50px;
+    width: 50px;
+    top: 70%;
+    left: 7%;
+}
+.circle-3,.circle-4{
+    height: 100px;
+    width: 100px;
+}
+.circle-3{
+    top: 78%;
+    left: 40%;
+}
+.circle-4{
+    top: 55%;
+    left: 82%;
+}
+.field{
+    width: 100%;
+    background: transparent;
+    border: 2px solid gray;
+    color: #38ef7d;
+    border-radius: 4px;
+    padding: 8px;
+    margin: 8px 0;
+    outline: none;
+}
+.btn{
+    width: 70px;
+    height: 40px;
+    border-radius: 4px;
+    background-color: #38ef7d;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.icon i:hover{
+    transform: scale(1.1);
+    color: #fff;
+    box-shadow: 0 0 10px 5px rgba(1, 107, 235, 0.6);
+}
+.fa-linkedin-in:hover{
+    background-color: #0a66c2;
+}
+.fa-github:hover{
+    background-color: #555;
+}
+.fa-codepen:hover{
+    background-color: #000;
+}
+.fa-envelope:hover{
+    background-color: #ea4335;
+}
+.btn:hover{
+    background-color: transparent;
+    color: #38ef7d;
+    border: 2px solid #38ef7d;
+    box-shadow: 0 0 15px #38ef7d, 0 0 26px #38ef7d;
+}
